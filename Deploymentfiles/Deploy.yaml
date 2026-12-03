@@ -7,7 +7,7 @@ metadata:
     app: fb-app
     env: prod
 spec:
-  replicas: 3
+  replicas: 4
  
   selector:
     matchLabels:
@@ -22,7 +22,7 @@ spec:
 
     spec:
       containers: 
-      - name: facebook-container
-        image: jenkins/jenkins:lts
+      - name: karthik-container
+        image: karthikpatelmarkhale/practice17:pythonimg_v1
         ports:
         - containerPort: 8080
