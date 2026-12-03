@@ -22,7 +22,7 @@ spec:
 
     spec:
       containers: 
-      - name: facebook-container
-        image: karthikpatelmarkhale/practice17:pythonimg_v1
+      - name: karthik patel
+        image: jenkins/jenkins:lts
         ports:
         - containerPort: 8080
